@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 class="para">Pythagorean Theorem Calculator</h2>
+
+        <div class="oppositeInput">
+            <label for="opposite">Opposite:</label>
+            <input type="number" class="opposite" placeholder="Enter opposite side">
+        </div>
+
+        <div class="adjacentInput">
+            <label for="adjacent">Adjacent:</label>
+            <input type="number" class="adjacent" placeholder="Enter adjacent side">
+        </div>
+        <p class="result"></p>
+    
+        <button onclick="calculateHypotenuse()">Calculate Hypotenuse</button>
+        <button onclick="resetCalculator()">Reset</button>
+        <p class="result"></p>
+    </div>
+    <script src="script/script.js"></script>
+</body>
+</html>
